@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Артуровское древо - Генератор дерева</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌳 Артуровское древо</h1>
+            <p>Генератор волшебных деревьев</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="controls">
+                <h2>Настройки дерева</h2>
+                
+                <div class="control-group">
+                    <label for="treeSize">Размер дерева:</label>
+                    <input type="range" id="treeSize" min="100" max="400" value="200" step="10">
+                    <span id="treeSizeValue">200</span>
+                </div>
+                
+                <div class="control-group">
+                    <label for="branchCount">Количество ветвей (до 50):</label>
+                    <input type="range" id="branchCount" min="5" max="50" value="15" step="1">
+                    <span id="branchCountValue">15</span>
+                </div>
+                
+                <div class="control-group">
+                    <label for="hasLeaves">Наличие листьев:</label>
+                    <input type="checkbox" id="hasLeaves" checked>
+                </div>
+                
+                <div class="control-group">
+                    <label for="trunkColor">Цвет ствола:</label>
+                    <input type="color" id="trunkColor" value="#8B4513">
+                </div>
+                
+                <div class="control-group">
+                    <label for="leafColor">Цвет листьев:</label>
+                    <input type="color" id="leafColor" value="#228B22">
+                </div>
+                
+                <div class="control-group">
+                    <label for="hasGrass">Наличие травы у подножья:</label>
+                    <input type="checkbox" id="hasGrass" checked>
+                </div>
+                
+                <button id="generateBtn" class="generate-btn">🌱 Сгенерировать дерево</button>
+                <button id="randomBtn" class="random-btn">🎲 Случайное дерево</button>
+            </div>
+            
+            <div class="tree-display">
+                <canvas id="treeCanvas" width="600" height="600"></canvas>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Создано с магией и любовью к природе ✨</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
